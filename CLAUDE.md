@@ -247,4 +247,38 @@ uv run ruff check .
 uv run lint-imports          # contratos de capas (import-linter)
 
 ```
+Respondé siempre en español. Todos los resúmenes, comentarios de PR, mensajes de commit y session logs en español.
+
+## Alcance y convergencia
+
+### Definition of done
+Toda tarea tiene un alcance explícito. Si el prompt no lo trae, pedilo ANTES
+de empezar — una sola vez, no a mitad del trabajo.
+
+### Regla de hallazgos
+Encontrar algo mejorable NO es autorización para arreglarlo.
+
+Todo lo que descubras fuera del alcance va a una lista `HALLAZGOS` al final
+del reporte, con una línea cada uno. No lo arregles, no abras ticket, no
+preguntes a mitad de la tarea. El humano decide después qué merece trabajo.
+
+Esto incluye refactors "de paso", renombres, tests que faltan, dependencias
+desactualizadas, y cualquier cosa que empiece con "ya que estaba acá".
+
+### Cuándo parar
+Detenete y reportá SOLO si:
+(a) el cambio rompería algo en producción
+(b) la realidad del código contradice el prompt
+(c) falta una credencial o permiso
+
+Todo lo demás resolvelo con tu criterio y dejá constancia de la decisión en
+el reporte. "No estaba seguro" no es motivo para parar: elegí, documentá por
+qué, seguí.
+
+### Fin de tarea
+El reporte NO termina en preguntas abiertas. Nada de "¿querés que además
+haga X?" — o X estaba en el alcance y lo hiciste, o no estaba y va a
+HALLAZGOS.
+
+Si terminaste, decí que terminaste.
 
